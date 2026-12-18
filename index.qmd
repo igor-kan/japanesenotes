@@ -1,0 +1,35 @@
+---
+title: "Japanese Notes"
+subtitle: "Study notes for Japanese"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Japanese Notes
+### Study notes for Japanese
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Japanese Notes](https://japanesenotes.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+Study notes and learning material for Japanese: kana, kanji, pronunciation, core vocabulary, grammar patterns, and reading practice.
+
+## What you will find
+
+- Kana & kanji
+- Pronunciation
+- Core vocabulary
+- Grammar patterns
+- Reading practice
